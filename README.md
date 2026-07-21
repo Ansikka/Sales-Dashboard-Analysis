@@ -38,19 +38,30 @@ Designed a dynamic Excel dashboard using Pivot Charts and Slicers for easy filte
 
 ## 📊 Dashboard Features
 Monthly Sales & Orders Trend
+
 Sales by Gender
+
 Order Status Distribution
+
 Top Performing States
+
 Age & Gender Analysis
+
 Sales by Channel
+
 Category-wise Sales
+
 Interactive Slicers for dynamic reporting
 
 ## 💡 Key Insights
 Women contributed approximately 65% of total purchases.
+
 Maharashtra, Karnataka, and Uttar Pradesh generated the highest sales.
+
 Customers aged 30–49 years placed nearly 50% of all orders.
+
 Amazon, Flipkart, and Myntra were the top-performing sales channels.
+
 Clothing was the highest-selling product category.
 
 ## ✅ Business Recommendation
